@@ -1,5 +1,6 @@
 * [☝ Introduction](Introduction.md)
 * [❗ Read this first](Read_this_first.md)
+* [• How data is stored and accessed](Data_storage_and_disk_access.md)
 * [1️⃣ Installation](Installation/Installation.md)
     * [• Docker](Installation/Docker.md)
     * [• RedHat and Centos](Installation/RHEL_and_Centos.md)
